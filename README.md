@@ -9,9 +9,8 @@ pipeline and one validation benchmark. Each paper corresponds to a tagged
 release of this repository.
 
 **Status:** private working repository. Paper 1 (JP-10 derivatives) is in
-preparation; the JP-10 data here are complete for optimization seeds 0 and 1
-and for the random sample. Seed 2 is at 290 of 300 evaluations. The
-final-candidate checks are complete.
+preparation; the JP-10 calculations are complete: three optimization runs (seeds 0, 1, 2),
+the random sample and the final-candidate checks.
 
 ## What the workflow does
 
@@ -59,7 +58,7 @@ scaffolds/
     runs/                 optimization logs (seeds 0, 1, 2), random sample
     final_checks/         extended conformer search and DFT frequencies for 15 candidates
     molecules/            one JSON per evaluated molecule: properties, optimized geometry, surface descriptors
-    tables/               Table S4: all 528 evaluated molecules
+    tables/               Table S4: all 612 evaluated molecules
     notebooks/            Kaggle notebooks used for the production runs
     figures/              figures of Paper 1 (600 dpi)
 ```
@@ -84,9 +83,14 @@ python pipeline/05_mobo.py --library scaffolds/JP10/library/library_JP10.csv \
 
 - Computed JP-10: NHOC_v 39.9 MJ/L (measured 39.6), density 0.945 g/cm³ (measured 0.936).
 - Seed 0 (diversity seeds) and seed 1 (stratified seeds), 300 evaluations each,
-  reach the same hypervolume (0.179 and 0.180) and the same best molecule.
-- 61 of the 528 evaluated molecules exceed JP-10 in all three objectives;
+  reach the same hypervolume (0.179 and 0.180) and the same best molecule;
+  seed 1 gets there in about half the evaluations.
+- Seed 2 (diversity seeds) finds the best structural family only after 286
+  evaluations and ends at a hypervolume of 0.146.
+- 61 of the 612 evaluated molecules exceed JP-10 in all three objectives;
   in a random sample of 147 the proportion is 2.0%.
+- Extended conformer searches and DFT frequencies for 15 candidates leave the
+  ranking unchanged.
 
 ## To do before public release
 
