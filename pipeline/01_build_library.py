@@ -38,6 +38,11 @@ SCAFFOLDS = {
     "JP10": {"name": "exo-tetrahydrodicyclopentadiene (exo-tricyclo[5.2.1.0^2,6]decane)",
              "smiles": "C1C[C@@H]2[C@H]3CC[C@H](C3)[C@@H]2C1",
              "locants": {3: "C1", 2: "C2", 1: "C3", 0: "C4", 9: "C5", 8: "C6", 6: "C7", 5: "C8", 4: "C9", 7: "C10"}},
+    # decalin (bicyclo[4.4.0]decane); SMILES atom order 0..9 = C2, C3, C4, C4a, C5, C6, C7, C8, C8a, C1
+    "DECT": {"name": "trans-decalin", "smiles": "C1CC[C@H]2CCCC[C@@H]2C1",
+             "locants": {9: "C1", 0: "C2", 1: "C3", 2: "C4", 3: "C4a", 4: "C5", 5: "C6", 6: "C7", 7: "C8", 8: "C8a"}},
+    "DECC": {"name": "cis-decalin", "smiles": "C1CC[C@H]2CCCC[C@H]2C1",
+             "locants": {9: "C1", 0: "C2", 1: "C3", 2: "C4", 3: "C4a", 4: "C5", 5: "C6", 6: "C7", 7: "C8", 8: "C8a"}},
 }
 
 POINT = {  # fragment SMILES, attachment atom = first atom
