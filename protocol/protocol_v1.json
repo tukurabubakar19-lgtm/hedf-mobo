@@ -1,0 +1,45 @@
+{
+ "version": "protocol-v1.0 (frozen 2026-11-08, benchmark Step 4)",
+ "levels": {
+  "opt": "B3LYP-D3(BJ)/6-31G(d) DF (gpu4pyscf)",
+  "sp": "M06-2X/def2-TZVP DF",
+  "thermal": "GFN2-xTB RRHO at xTB minimum (finite-difference Hessian), 298.15 K"
+ },
+ "H298_ref_Eh": {
+  "CC": -79.72572600055862,
+  "CCC": -119.00327538169985,
+  "CC(C)C": -158.28331023637273,
+  "CC(C)(C)C": -197.56461672721662,
+  "C1CC1": -117.79302130711197
+ },
+ "dHf_gas_ref_kJmol": {
+  "CC": -83.7,
+  "CCC": -104.6,
+  "CC(C)C": -134.3,
+  "CC(C)(C)C": -168.2,
+  "C1CC1": 53.3
+ },
+ "delta3_kJmol": 11.95975556892634,
+ "dHvap_politzer_kcal": {
+  "a": 2.13,
+  "b": 0.93,
+  "c": -17.844,
+  "form": "a*sqrt(SA)+b*sqrt(nu*sig2tot)+c",
+  "status": "literature [VERIFY coefficients]"
+ },
+ "density_refit": {
+  "alpha": 2.091667863715371,
+  "beta": -0.009013698117343228,
+  "gamma": -0.45800731836270403,
+  "form": "alpha*(M/V)+beta*nu*sig2tot+gamma, V in A^3 at 0.001 au, M in g/mol",
+  "n": 6,
+  "LOO_MAE": 0.012633534955658499,
+  "status": "PROVISIONAL (6 points)"
+ },
+ "combustion_products_dHf_kJmol": {
+  "CO2_g": -393.51,
+  "H2O_g": -241.826,
+  "source": "CODATA key values"
+ },
+ "benchmark_MAE_dHf_gas_kJmol": 4.86
+}

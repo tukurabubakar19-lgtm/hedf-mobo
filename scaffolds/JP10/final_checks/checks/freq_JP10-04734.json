@@ -1,0 +1,10 @@
+{
+ "H_corr_dft_Ha": 0.40908426819624943,
+ "zpe_Ha": 0.3943798930784588,
+ "n_imag_dft": 0,
+ "max_imag_cm1": 0.0,
+ "lowest_real_freq_cm1": 58.38805516498501,
+ "hessian_method": "finite-difference (central, 0.005 Bohr)",
+ "analytic_error": null,
+ "wall_s": 2217.8
+}

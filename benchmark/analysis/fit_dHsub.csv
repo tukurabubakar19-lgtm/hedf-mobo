@@ -1,0 +1,10 @@
+id,name,exp,lit_model,refit
+C01,Adamantane,58.5,53.9981,61.5288
+C02,Protoadamantane,64.9,54.6156,62.1654
+C03,1-Methyladamantane,67.8,61.6953,70.0413
+C04,"2,2-Dimethyladamantane",73.6,65.5318,74.6745
+C06,Diamantane,95.9,69.8659,79.7343
+C07,1-Methyldiamantane,80.7,76.1955,86.8494
+C08,Cubane,55.2,42.2429,47.5883
+F01,Norbornane,47.3,43.318,49.0874
+F06,endo-THDCPD,51.2,55.7699,63.4308

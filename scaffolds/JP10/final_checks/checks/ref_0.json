@@ -1,0 +1,14 @@
+{
+ "smiles": "CC",
+ "E_sp_Ha": -79.80432966177534,
+ "H298_xtbthermal_Ha": -79.72568725451082,
+ "H298_dftthermal_Ha": -79.72464233364262,
+ "H_corr_dft_Ha": 0.07968732813272626,
+ "zpe_Ha": 0.07527631243614169,
+ "n_imag_dft": 0,
+ "max_imag_cm1": 0.0,
+ "lowest_real_freq_cm1": 314.5584951459591,
+ "hessian_method": "analytic",
+ "analytic_error": null,
+ "wall_s": 16.2
+}

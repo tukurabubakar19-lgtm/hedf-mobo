@@ -1,0 +1,35 @@
+{
+ "scaffold": "JP10",
+ "scaffold_smiles": "C1C[C@@H]2[C@H]3CC[C@H](C3)[C@@H]2C1",
+ "n_single_modifications": 167,
+ "n_combinations_raw": 14028,
+ "max_c": 16,
+ "sa_delta": 1.5,
+ "saturated_only": true,
+ "substituents": {
+  "methyl": "C",
+  "ethyl": "CC",
+  "n-propyl": "CCC",
+  "isopropyl": "C(C)C",
+  "tert-butyl": "C(C)(C)C",
+  "cyclopropyl": "C1CC1",
+  "cyclobutyl": "C1CCC1",
+  "cyclopentyl": "C1CCCC1",
+  "cyclopropylmethyl": "CC1CC1",
+  "spiro-cyclopropane": "spiro ring +2C",
+  "spiro-cyclobutane": "spiro ring +3C",
+  "fused-cyclopropane": "+1C bridge"
+ },
+ "n_unique_before_sa": 7532,
+ "sa_parent": 4.123,
+ "sa_cutoff": 5.623,
+ "n_passing_absolute_SA_4.5": 93,
+ "rejected": {
+  "h_budget_or_sanitise": 1036,
+  "max_c": 5460,
+  "sa": 555
+ },
+ "n_final": 6978,
+ "n_mono": 167,
+ "n_di": 6810
+}

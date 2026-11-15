@@ -1,0 +1,274 @@
+{
+ "C01": {
+  "H_corr_dft": 0.25296184866670046,
+  "H_corr_xtb": 0.2484519682348816,
+  "nimag_xtb": 0,
+  "smiles": "C1C2CC3CC1CC(C2)C3",
+  "name": "Adamantane",
+  "E_sp": -390.68054157969596
+ },
+ "C02": {
+  "H_corr_dft": 0.2528480742147394,
+  "H_corr_xtb": 0.24853365136587632,
+  "nimag_xtb": 0,
+  "smiles": "C1CC2CC3CC1CC2C3",
+  "name": "Protoadamantane",
+  "E_sp": -390.66359098518126
+ },
+ "C03": {
+  "H_corr_dft": 0.28208327883277207,
+  "H_corr_xtb": 0.27732630809248504,
+  "nimag_xtb": 0,
+  "smiles": "CC12CC3CC(CC(C3)C1)C2",
+  "name": "1-Methyladamantane",
+  "E_sp": -429.9930579830367
+ },
+ "C04": {
+  "H_corr_dft": 0.3122927885405602,
+  "H_corr_xtb": 0.30693817985870103,
+  "nimag_xtb": 0,
+  "smiles": "CC1(C)C2CC3CC(C2)CC1C3",
+  "name": "2,2-Dimethyladamantane",
+  "E_sp": -469.2932670558405
+ },
+ "C05": {
+  "H_corr_dft": 0.3694792927385606,
+  "H_corr_xtb": 0.36399225935937485,
+  "nimag_xtb": 0,
+  "smiles": "CC12CC3(C)CC(C)(C1)CC(C)(C2)C3",
+  "name": "1,3,5,7-Tetramethyladamantane",
+  "E_sp": -547.9290285126956
+ },
+ "C06": {
+  "H_corr_dft": 0.32775489675043445,
+  "H_corr_xtb": 0.32180342169306303,
+  "nimag_xtb": 0,
+  "smiles": "C1C2CC3C4C1C5CC(C4)CC3C5C2",
+  "name": "Diamantane",
+  "E_sp": -545.5259930526581
+ },
+ "C07": {
+  "H_corr_dft": 0.3571952991035232,
+  "H_corr_xtb": 0.35087693784885426,
+  "nimag_xtb": 0,
+  "smiles": "CC12CC3CC4C5CC(CC41)CC2C5C3",
+  "name": "1-Methyldiamantane",
+  "E_sp": -584.8347895667321
+ },
+ "C08": {
+  "H_corr_dft": 0.13996186040736802,
+  "H_corr_xtb": 0.1392835484425121,
+  "nimag_xtb": 0,
+  "smiles": "C12C3C4C1C1C2C3C41",
+  "name": "Cubane",
+  "E_sp": -309.4378018300922
+ },
+ "F01": {
+  "H_corr_dft": 0.18472638575900646,
+  "H_corr_xtb": 0.1816886808556053,
+  "nimag_xtb": 0,
+  "smiles": "C1CC2CCC1C2",
+  "name": "Norbornane",
+  "E_sp": -273.93052003732475
+ },
+ "F02": {
+  "H_corr_dft": 0.24436418814002536,
+  "H_corr_xtb": 0.24039296688021788,
+  "nimag_xtb": 0,
+  "smiles": "CCC1CC2CCC1C2",
+  "name": "2-Ethylnorbornane",
+  "E_sp": -352.5463543164368
+ },
+ "F03": {
+  "H_corr_dft": 0.13496902784658005,
+  "H_corr_xtb": 0.13223139785831686,
+  "nimag_xtb": 0,
+  "smiles": "C1=CC2C=CC1C2",
+  "name": "Norbornadiene",
+  "E_sp": -271.45478420356903
+ },
+ "F04": {
+  "H_corr_dft": 0.13455611111231747,
+  "H_corr_xtb": 0.13267340601656538,
+  "nimag_xtb": 0,
+  "smiles": "C1C2C3C2C2C1C32",
+  "name": "Quadricyclane",
+  "E_sp": -271.4318478497652
+ },
+ "F05": {
+  "H_corr_dft": 0.2519462154385792,
+  "H_corr_xtb": 0.24775911512245902,
+  "nimag_xtb": 0,
+  "smiles": "C1C[C@@H]2[C@H]3CC[C@H](C3)[C@@H]2C1",
+  "name": "exo-THDCPD (JP-10)",
+  "E_sp": -390.65529805766914
+ },
+ "F06": {
+  "H_corr_dft": 0.25226314627877855,
+  "H_corr_xtb": 0.24808958416623636,
+  "nimag_xtb": 0,
+  "smiles": "C1C[C@@H]2[C@@H]3CC[C@@H](C3)[C@@H]2C1",
+  "name": "endo-THDCPD",
+  "E_sp": -390.6514136978458
+ },
+ "F07": {
+  "H_corr_dft": 0.275457726538491,
+  "H_corr_xtb": 0.27075040761339964,
+  "nimag_xtb": 0,
+  "smiles": "C1CC[C@H]2CCCC[C@@H]2C1",
+  "name": "trans-Decalin",
+  "E_sp": -391.87805657432784
+ },
+ "F08": {
+  "H_corr_dft": 0.2758206099320546,
+  "H_corr_xtb": 0.27100088820348084,
+  "nimag_xtb": 0,
+  "smiles": "C1CC[C@H]2CCCC[C@H]2C1",
+  "name": "cis-Decalin",
+  "E_sp": -391.87421923255624
+ },
+ "F09": {
+  "H_corr_dft": 0.24514369955949178,
+  "H_corr_xtb": 0.2411018533613726,
+  "nimag_xtb": 0,
+  "smiles": "C1CC[C@H]2CCC[C@@H]2C1",
+  "name": "trans-Hexahydroindane",
+  "E_sp": -352.55850363847657
+ },
+ "F10": {
+  "H_corr_dft": 0.335794342194788,
+  "H_corr_xtb": 0.32905126555356884,
+  "nimag_xtb": 1,
+  "smiles": "C1CCC(CC1)C1CCCCC1",
+  "name": "Bicyclohexyl",
+  "E_sp": -470.4877281809263
+ },
+ "F11": {
+  "H_corr_dft": 0.2730020732734033,
+  "H_corr_xtb": 0.2687248143764145,
+  "nimag_xtb": 2,
+  "smiles": "C1CCC(C1)C1CCCC1",
+  "name": "1,1'-Bicyclopentyl",
+  "E_sp": -391.8558978330457
+ },
+ "R01": {
+  "H_corr_dft": 0.04902677431172009,
+  "H_corr_xtb": 0.048627756625002086,
+  "nimag_xtb": 0,
+  "smiles": "C",
+  "name": "Methane",
+  "E_sp": -40.50025022061857
+ },
+ "R02": {
+  "H_corr_dft": 0.07968652488291639,
+  "H_corr_xtb": 0.07864217392252468,
+  "nimag_xtb": 0,
+  "smiles": "CC",
+  "name": "Ethane",
+  "E_sp": -79.80436817448114
+ },
+ "R03": {
+  "H_corr_dft": 0.10965053336215647,
+  "H_corr_xtb": 0.10812717198677779,
+  "nimag_xtb": 0,
+  "smiles": "CCC",
+  "name": "Propane",
+  "E_sp": -119.11140255368663
+ },
+ "R04": {
+  "H_corr_dft": 0.139639257261706,
+  "H_corr_xtb": 0.13762714914862237,
+  "nimag_xtb": 0,
+  "smiles": "CCCC",
+  "name": "n-Butane",
+  "E_sp": -158.4184318401571
+ },
+ "R05": {
+  "H_corr_dft": 0.1391419937218643,
+  "H_corr_xtb": 0.1372558410400366,
+  "nimag_xtb": 0,
+  "smiles": "CC(C)C",
+  "name": "Isobutane",
+  "E_sp": -158.42056607741276
+ },
+ "R06": {
+  "H_corr_dft": 0.16837364487881246,
+  "H_corr_xtb": 0.16618677391438505,
+  "nimag_xtb": 0,
+  "smiles": "CC(C)(C)C",
+  "name": "Neopentane",
+  "E_sp": -197.730803501131
+ },
+ "R07": {
+  "H_corr_dft": 0.08609043277546391,
+  "H_corr_xtb": 0.08469465759092885,
+  "nimag_xtb": 0,
+  "smiles": "C1CC1",
+  "name": "Cyclopropane",
+  "E_sp": -117.8777159647029
+ },
+ "R08": {
+  "H_corr_dft": 0.11657531070835603,
+  "H_corr_xtb": 0.11494265495048668,
+  "nimag_xtb": 0,
+  "smiles": "C1CCC1",
+  "name": "Cyclobutane",
+  "E_sp": -157.18271244718918
+ },
+ "R09": {
+  "H_corr_dft": 0.1477061172026879,
+  "H_corr_xtb": 0.14541533065332626,
+  "nimag_xtb": 0,
+  "smiles": "C1CCCC1",
+  "name": "Cyclopentane",
+  "E_sp": -196.52055495376084
+ },
+ "R10": {
+  "H_corr_dft": 0.17804795030900777,
+  "H_corr_xtb": 0.1750630148979607,
+  "nimag_xtb": 0,
+  "smiles": "C1CCCCC1",
+  "name": "Cyclohexane",
+  "E_sp": -235.83842391708222
+ },
+ "R11": {
+  "H_corr_dft": 0.11573394684964455,
+  "H_corr_xtb": 0.11385843385344019,
+  "nimag_xtb": 0,
+  "smiles": "CC1CC1",
+  "name": "Methylcyclopropane",
+  "E_sp": -157.18713370624425
+ },
+ "R12": {
+  "H_corr_dft": 0.12144575009310188,
+  "H_corr_xtb": 0.1194976766709643,
+  "nimag_xtb": 0,
+  "smiles": "C1CC12CC2",
+  "name": "Spiropentane",
+  "E_sp": -195.25157818426655
+ },
+ "R13": {
+  "H_corr_dft": 0.09156924792478094,
+  "H_corr_xtb": 0.08989284673557367,
+  "nimag_xtb": 0,
+  "smiles": "C1C2C1C2",
+  "name": "Bicyclo[1.1.0]butane",
+  "E_sp": -155.93713635824827
+ },
+ "R14": {
+  "H_corr_dft": 0.20752930830337846,
+  "H_corr_xtb": 0.20417385838714427,
+  "nimag_xtb": 0,
+  "smiles": "CC1CCCCC1",
+  "name": "Methylcyclohexane",
+  "E_sp": -275.14811235252444
+ },
+ "T01": {
+  "H_corr_dft": 0.2480962046154218,
+  "H_corr_xtb": 0.2437749429664959,
+  "nimag_xtb": 0,
+  "smiles": "CC1=CCC2CC1C2(C)C",
+  "name": "alpha-Pinene",
+  "E_sp": -390.61220665182816
+ }
+}
