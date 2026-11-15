@@ -1,0 +1,66 @@
+{
+ "form": "alpha*(M/V)+beta*nu*sig2tot+gamma",
+ "chosen": {
+  "variant": "all in_fit",
+  "n": 22,
+  "alpha": 1.7707977639544235,
+  "beta": -0.004667078574862797,
+  "gamma": -0.2607683533214499,
+  "MAE_fit": 0.011633611862902,
+  "MAE_LOO": 0.01447713068656317,
+  "max_abs_LOO": 0.038448383221961646,
+  "worst_LOO": "quadricyclane"
+ },
+ "variants": [
+  {
+   "variant": "all in_fit",
+   "n": 22,
+   "alpha": 1.7707977639544235,
+   "beta": -0.004667078574862797,
+   "gamma": -0.2607683533214499,
+   "MAE_fit": 0.011633611862902,
+   "MAE_LOO": 0.01447713068656317,
+   "max_abs_LOO": 0.038448383221961646,
+   "worst_LOO": "quadricyclane"
+  },
+  {
+   "variant": "grade A only",
+   "n": 20,
+   "alpha": 1.7809363636293565,
+   "beta": -0.004910612181382206,
+   "gamma": -0.2661849881628094,
+   "MAE_fit": 0.012002421099782617,
+   "MAE_LOO": 0.015141296077058237,
+   "max_abs_LOO": 0.037281310090941155,
+   "worst_LOO": "quadricyclane"
+  },
+  {
+   "variant": "without flexible chains (>=5 C chain)",
+   "n": 16,
+   "alpha": 1.857623910489193,
+   "beta": -0.004634248261747967,
+   "gamma": -0.3207231628843065,
+   "MAE_fit": 0.009781999803049342,
+   "MAE_LOO": 0.013016645007803897,
+   "max_abs_LOO": 0.030231517990756185,
+   "worst_LOO": "quadricyclane"
+  }
+ ],
+ "old_coef": [
+  2.091667863715371,
+  -0.009013698117343228,
+  -0.45800731836270403
+ ],
+ "old_MAE_on_set": 0.013085130448583438,
+ "propagation": {
+  "n": 612,
+  "JP10_NHOC_v_old": 39.90835243841741,
+  "JP10_NHOC_v_new": 39.23817151244717,
+  "mean_shift_NHOC_v": -0.5481940218155831,
+  "spearman_rank_corr": 0.9827095430755798,
+  "dominating_old": 61,
+  "dominating_new": 64,
+  "dominating_both": 61,
+  "top20_overlap": 15
+ }
+}
