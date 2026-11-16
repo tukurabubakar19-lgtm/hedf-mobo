@@ -1,0 +1,11 @@
+{
+ "row": {
+  "mol_id": "DEC-02097",
+  "smiles": "C1CC[C@H]2C[C@]34C[C@@]3(C[C@H]2C1)C4",
+  "status": "failed: RuntimeError: embedding failed",
+  "method": "protocol-v1.0 (frozen 2026-11-08, benchmark Step 4) | gpu4pyscf",
+  "wall_s": 95.7
+ },
+ "traceback": "Traceback (most recent call last):\n  File \"/kaggle/working/hedf_core.py\", line 218, in evaluate\n    mol, sym, nums, xyz = best_conformer(smiles, S[\"n_conf\"]); t[\"conf\"] = time.time() - t0\n                          ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/kaggle/working/hedf_core.py\", line 96, in best_conformer\n    raise RuntimeError(\"embedding failed\")\nRuntimeError: embedding failed\n",
+ "timings_s": {}
+}
