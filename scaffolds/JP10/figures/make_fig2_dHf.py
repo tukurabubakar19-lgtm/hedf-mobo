@@ -28,7 +28,7 @@ b.set_yticks(y); b.set_yticklabels(s.name,fontsize=7); b.tick_params(axis='y',le
 yc=list(s.name).index('Cubane'); b.scatter([cub.calc-603.4],[yc],marker='o',s=22,facecolors='white',edgecolors=ink,linewidths=0.7,zorder=4)
 b.text(cub.calc-603.4+0.8,yc,'vs 603.4',va='center',fontsize=6.5,color='0.3')
 b.set_xlim(-13,13); b.set_ylim(-1.7,len(s)-0.4); b.set_xlabel('Computed − experimental (kJ mol$^{-1}$)')
-b.text(-4.7,-1.15,'shaded: ±5 kJ mol$^{-1}$',ha='left',va='center',fontsize=6.5,color='0.4')
+b.text(5.4,-1.15,'shaded: ±5',ha='left',va='center',fontsize=6.5,color='0.4')
 from matplotlib.patches import Patch
 b.legend(handles=[Patch(color=accent,label='contains three-membered rings'),Patch(color=base,label='other hydrocarbons')],loc='lower left',fontsize=6.5,frameon=False,bbox_to_anchor=(-0.02,1.0),ncol=2,handlelength=1.2,columnspacing=1.0)
 fig.canvas.draw(); r=fig.canvas.get_renderer()
