@@ -34,7 +34,7 @@ def draw(smi,cg=True):
     im=im.crop((max(xs.min()-p,0),max(ys.min()-p,0),xs.max()+p,ys.max()+p))
     # pad to common box 1100x800 keeping scale
     bg=Image.new('RGBA',(1000,820),(255,255,255,0)); bg.paste(im,((1000-im.width)//2,(820-im.height)//2)); return bg
-W=17.1/2.54; fig,axs=plt.subplots(2,5,figsize=(W,W*0.50)); fig.subplots_adjust(left=0.005,right=0.995,top=0.92,bottom=0.02,wspace=0.06,hspace=0.5)
+W=16.7/2.54; fig,axs=plt.subplots(2,5,figsize=(W,W*0.50)); fig.subplots_adjust(left=0.005,right=0.995,top=0.92,bottom=0.02,wspace=0.06,hspace=0.5)
 for i,(ax,(mid,name,c)) in enumerate(zip(axs.flat,items)):
     lab,col=cat[c]; r=d.loc[mid]; ax.imshow(draw(r.smiles,cg=mid not in ALT)); ax.set_axis_off()
     ax.set_title(f'{i+1}',fontsize=9,fontweight='bold',color=col if c!='hv' else ink,loc='left',pad=2)
