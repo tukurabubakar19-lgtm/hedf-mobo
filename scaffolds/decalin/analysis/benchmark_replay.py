@@ -11,7 +11,7 @@ Strategies
              JP-10 as the hypervolume reference point (the search is rewarded only for beating JP-10).
              Hypervolume reported as a metric uses the nadir of the pool instead, so it measures the whole front.
 Initial designs (all start with both parents added): random, maxmin (Tanimoto diversity), stratified
-(proportional over scaffold x substituent class).
+(every one of the twelve modifications at least once, cis and trans alternating).
 
 Targets
   winners  : molecules that beat JP-10 in all three objectives (NHOC_v, NHOC_m up; strain per C down)
@@ -101,14 +101,16 @@ def init_maxmin(rng, pool, n, fps):
 
 
 def init_stratified(rng, pool, n, df):
-    strata = df.iloc[pool].groupby(['scaffold', 'cls']).groups
-    sizes = {k: len(v) for k, v in strata.items()}
-    tot = sum(sizes.values())
-    alloc = {k: max(1, int(round(n * s / tot))) for k, s in sizes.items()}
-    while sum(alloc.values()) > n: alloc[max(alloc, key=alloc.get)] -= 1
-    while sum(alloc.values()) < n: alloc[max(sizes, key=lambda k: sizes[k] / alloc[k])] += 1
-    sel = []
-    for k, idx in strata.items(): sel += list(rng.choice(np.asarray(idx), alloc[k], replace=False))
+    """Every one of the twelve modifications at least once, cis and trans alternating; the rest random
+    with cis/trans in proportion to the pool."""
+    sel, scaf = [], ['DECC', 'DECT']
+    mods = sorted(set().union(*df.mods.iloc[pool])); rng.shuffle(mods)
+    for i, m in enumerate(mods):
+        cand = [j for j in pool if m in df.mods.iat[j] and j not in sel and df.scaffold.iat[j] == scaf[i % 2]]
+        if not cand: cand = [j for j in pool if m in df.mods.iat[j] and j not in sel]
+        sel.append(int(rng.choice(cand)))
+    rest = np.setdiff1d(pool, sel)
+    sel += [int(i) for i in rng.choice(rest, n - len(sel), replace=False)]
     return sel
 
 
