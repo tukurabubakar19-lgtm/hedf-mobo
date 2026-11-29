@@ -159,7 +159,7 @@ def select_batch(model, Xtr, Xcand, ref, q, prefilter=256, mc=64):
 
 
 def run_mobo(df, X, Y, fps, design, seed, n_init, q, budget, ref, parents):
-    rng = np.random.default_rng(seed)
+    rng = np.random.default_rng(seed); torch.manual_seed(seed)   # reproducible GP fits and MC samples
     pool = np.setdiff1d(np.arange(len(df)), parents)
     f = {'random': lambda: init_random(rng, pool, n_init),
          'maxmin': lambda: init_maxmin(rng, pool, n_init, fps),
