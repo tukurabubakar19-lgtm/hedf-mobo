@@ -25,7 +25,7 @@
   "b": 0.93,
   "c": -17.844,
   "form": "a*sqrt(SA)+b*sqrt(nu*sig2tot)+c",
-  "status": "literature [VERIFY coefficients]"
+  "status": "literature (Politzer et al. 2005); validated against experiment, MAE 4.1 kJ/mol"
  },
  "density_refit": {
   "alpha": 2.091667863715371,

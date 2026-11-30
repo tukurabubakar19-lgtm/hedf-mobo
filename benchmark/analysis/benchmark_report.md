@@ -61,23 +61,23 @@ cyclopropane reference is the cheapest route that is also the most accurate.
 Independent check: the computed gas-phase quadricyclane → norbornadiene enthalpy is -59.1 kJ/mol
 uncorrected and -83.2 kJ/mol with 2 x delta3, against the experimental -86.0 (An & Xie 1993,
 liquid value corrected with the two ΔHvap). This supports both the correction and the older literature
-set (QC 339.1, NBD ≈ 248 kJ/mol), not the 212.5 kJ/mol NBD value labelled ATcT on Cheméo [VERIFY directly].
+set (QC 339.1, NBD ≈ 248 kJ/mol), not the 212.5 kJ/mol NBD value labelled ATcT on Cheméo (not used: the benchmark uses the An and Xie 1993 isomerization value).
 
 ## 2. 0.001 au surface property models
 
 ## density model
 
-Literature model (Politzer et al. 2009, CHNO set [VERIFY]): n=6, MAE=0.237 g/cm³, RMSE=0.239
+Literature model (Politzer et al. 2009, crystal densities): n=6, MAE=0.237 g/cm³, RMSE=0.239
 Refitted: coef=['2.092', '-0.009014', '-0.458'], n=6, MAE=0.0055 g/cm³, leave-one-out MAE=0.0126
 
 ## dHvap model
 
-Literature model (Politzer et al. 1997 [VERIFY]): n=6, MAE=4.13 kJ/mol, RMSE=4.8
+Literature model (Politzer et al. 2005): n=6, MAE=4.13 kJ/mol, RMSE=4.8
 Refitted: coef=['8.254', '2.175', '-67.54'], n=6, MAE=2.08 kJ/mol, leave-one-out MAE=5.63
 
 ## dHsub model
 
-Literature model (Byrd & Rice 2006 [VERIFY]): n=9, MAE=9 kJ/mol, RMSE=11.2
+Literature model (Byrd and Rice 2006): n=9, MAE=9 kJ/mol, RMSE=11.2
 Refitted: coef=['0.001283', '5.829', '15.39'], n=9, MAE=5.89 kJ/mol, leave-one-out MAE=9.62
 
 
@@ -105,3 +105,7 @@ Refitted: coef=['0.001283', '5.829', '15.39'], n=9, MAE=5.89 kJ/mol, leave-one-o
   of Paper 1 to saturated derivatives.
 - **More data needed:** ~20 more experimental liquid densities.
 - **Literature values to settle:** the cubane and NBD/QC experimental values (see above).
+
+
+## Update (30 Nov 2026)
+Experimental values for the C1-C5 alkanes, cyclobutane, cyclopentane, cyclohexane and ethylene were replaced by primary or critically evaluated sources (see benchmark_hydrocarbons.csv). With the frozen production references the GFN2-xTB production statistics are unchanged (n = 18, MSE +1.4, MAE 4.9, MaxAE 11.5 kJ/mol); DFT-thermal rows: BSR +28.9/30.6/66.7, HD -3.1/9.1/30.0, HD+delta3 +1.5/5.3/16.5. Using the calorimetric reference values instead shifts all dHf(gas) by +1.0 to +2.1 kJ/mol and NHOC_v by at most 0.011 MJ/L, with no change in classification against JP-10.

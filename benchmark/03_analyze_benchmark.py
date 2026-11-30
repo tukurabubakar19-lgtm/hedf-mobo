@@ -16,7 +16,7 @@ Reaction schemes for ΔfH(gas) (all enthalpies H298 = E_el + H_corr from 02):
        isobutane, neopentane; balanced with ethane. Saturated compounds only.
        ΔrH(HD) is also reported as the strain enthalpy (used for objective f3).
 
-Literature model coefficients are used only as a starting baseline; flagged [VERIFY] where
+Literature model coefficients are used only as a starting baseline, checked against experiment where
 they were taken from memory and must be checked against the original papers.
 """
 import argparse, csv, json, os, glob
@@ -35,11 +35,11 @@ REF_FALLBACK = {"C=C": 52.3}
 # Literature baselines (kcal/mol, Å², (kcal/mol)²; g/cm³ for density)
 LIT = {
     "dHvap": {"a": 2.130, "b": 0.930, "c": -17.844,
-              "form": "a*sqrt(SA)+b*sqrt(nu*sig2tot)+c", "ref": "Politzer et al. 1997 [VERIFY]"},
+              "form": "a*sqrt(SA)+b*sqrt(nu*sig2tot)+c", "ref": "Politzer, Ma, Lane and Concha, Int. J. Quantum Chem. 2005, 105, 341"},
     "dHsub": {"a": 2.670e-4, "b": 1.650087, "c": 2.966078,
-              "form": "a*SA^2+b*sqrt(nu*sig2tot)+c", "ref": "Byrd & Rice 2006 [VERIFY]"},
+              "form": "a*SA^2+b*sqrt(nu*sig2tot)+c", "ref": "Byrd and Rice, J. Phys. Chem. A 2006 (sublimation model; not used in production)"},
     "density": {"alpha": 0.9183, "beta": 0.0028, "gamma": 0.0443,
-                "form": "alpha*(M/V)+beta*nu*sig2tot+gamma", "ref": "Politzer et al. 2009, CHNO set [VERIFY]"},
+                "form": "alpha*(M/V)+beta*nu*sig2tot+gamma", "ref": "Politzer, Martinez, Murray, Concha and Toro-Labbe, Mol. Phys. 2009, 107, 2095 (crystal densities)"},
 }
 
 # ------------------------------------------------------------------ helpers

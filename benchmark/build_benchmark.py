@@ -1,3 +1,5 @@
+# NOTE (30 Nov 2026): this script built the first version of benchmark_hydrocarbons.csv. Several entries were later
+# replaced by primary sources directly in the CSV, which is now the authoritative record; do not re-run this script.
 """Build benchmark_hydrocarbons.csv: experimental thermochemistry for C/H benchmark compounds.
 
 Rules: every number comes from a cited source; nothing is estimated here.
