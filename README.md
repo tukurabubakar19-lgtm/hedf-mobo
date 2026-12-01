@@ -40,6 +40,14 @@ Full settings are in `protocol/protocol_v1.json`; the reasons for each choice
 are in `protocol/DECISIONS.md`. Benchmark accuracy: mean absolute error
 4.9 kJ/mol in ΔfH°(g) for 18 hydrocarbons (`benchmark/analysis/`).
 
+The experimental reference values and their sources are in
+`benchmark/benchmark_hydrocarbons.csv` and
+`benchmark/density_calibration/density_calibration_set.csv`; these two files
+are the authoritative record. `benchmark/build_benchmark.py` built the first
+version of the benchmark file and still carries the "[VERIFY]" flags of that
+draft, as do some archived Kaggle notebooks that printed it. All of those
+flags were resolved with primary sources in the two CSV files.
+
 ## Layout
 
 ```
