@@ -1,4 +1,4 @@
-"""Scheme 1: retrosynthetic analysis of lead 2 (1-methyl-2-cyclopentyl-exo-tricyclo[5.2.1.0^2,6]decane)."""
+"""Scheme 1 (revised): retrosynthetic analysis of lead 2 (1-methyl-2-cyclopentyl-exo-tricyclo[5.2.1.0^2,6]decane)."""
 import io, numpy as np, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from rdkit import Chem
 from rdkit.Chem import rdDepictor
@@ -25,14 +25,13 @@ def mol_img(smi, template=True, stereo=True):
 S={
  'target':'C[C@]12CC[C@H](C1)[C@@H]1CCC[C@@]12C1CCCC1',
  'endo':'CC12CCC(C1)C1CCCC21C1CCCC1',
- 'adduct':'CC12C=CC(C1)C1CC=CC21C1CCCC1',
+ 'ketone':'CC12C=CC(C1)C1CCC(=O)C21C1CCCC1',
  'mcpd':'CC1=CC=CC1',
- 'cpcpd':'C1CCC(C1)C1=CC=CC1',
- 'fulvene':'C1CCC(C1)=C1C=CC=C1',
- 'cpd':'C1C=CC=C1',
+ 'enone':'O=C1CCC=C1C1CCCC1',
+ 'ylidene':'O=C1CCCC1=C1CCCC1',
  'cpone':'O=C1CCCC1',
 }
-imgs={k:mol_img(v, template=k in ('target','endo','adduct'), stereo=(k=='target')) for k,v in S.items()}
+imgs={k:mol_img(v, template=k in ('target','endo','ketone'), stereo=(k=='target')) for k,v in S.items()}
 W=17.1/2.54; H=W*0.50
 fig=plt.figure(figsize=(W,H)); ax=fig.add_axes([0,0,1,1]); ax.set_xlim(0,171); ax.set_ylim(4,171*0.50+4); ax.set_axis_off()
 PX=0.036  # mm per pixel of the drawings (common scale)
@@ -65,19 +64,15 @@ def plus(x,y): ax.text(x,y,'+',ha='center',va='center',fontsize=11,color=ink)
 # ---- row 1 (left to right): 2  =>  11  =>  12
 y1=72
 place('target',16,y1); label(16,y1-11,'2','lead candidate (exo)')
-retro(31,51,y1,'isomerization\n(endo → exo)','AlCl$_3$ (ref. 70)')
+retro(31,51,y1,'isomerization\n(endo → exo)','AlCl$_3$ (refs 70, 71)')
 place('endo',66,y1); label(66,y1-11,'11','endo isomer')
-retro(81,101,y1,'hydrogenation','H$_2$, Pd/C (ref. 70)')
-place('adduct',118,y1); label(118,y1-11,'12','Diels–Alder adduct')
-# ---- down arrow from 12 to the diene pair
-retro_down(118,y1-20,y1-33,'Diels–Alder','co-dimerization,\nheat (ref. 71)')
-# ---- row 2 (right to left): 13 + 14  =>  15  =>  16 + 17
+retro(81,101,y1,'hydrogenation,\ndeoxygenation','H$_2$, HDO catalyst\n(ref. 72)')
+place('ketone',118,y1); label(118,y1-11,'12','Diels–Alder adduct')
+retro_down(118,y1-20,y1-33,'Diels–Alder','AlCl$_3$\n(refs 74, 75)')
 y2=27
-place('mcpd',150,y2); label(150,y2-10,'13','1-methylcyclo-\npentadiene')
-plus(132,y2)
-place('cpcpd',114,y2); label(114,y2-10,'14','cyclopentyl-\ncyclopentadiene')
-ax.text(150,y2+8,'from methylcyclopentadiene\ndimer by cracking (ref. 71)',ha='center',va='bottom',fontsize=5.8,color=acc,linespacing=1.1)
-# arrow from 14 leftwards (pointing left = towards precursors)
+place('mcpd',152,y2); label(152,y2-10,'13','1-methylcyclo-\npentadiene')
+ax.text(152,y2+8,'by cracking of methyl-\ncyclopentadiene dimer',ha='center',va='bottom',fontsize=5.8,color=acc,linespacing=1.1)
+plus(135,y2)
 def retro_left(x0,x1,y,above,below):
     g=0.75; hl=2.6
     ax.plot([x0,x1+hl*0.55],[y+g,y+g],color=ink,lw=0.9); ax.plot([x0,x1+hl*0.55],[y-g,y-g],color=ink,lw=0.9)
@@ -85,13 +80,13 @@ def retro_left(x0,x1,y,above,below):
     xm=(x0+x1)/2
     ax.text(xm,y+2.8,above,ha='center',va='bottom',fontsize=6.3,color=ink,linespacing=1.1)
     ax.text(xm,y-2.8,below,ha='center',va='top',fontsize=6.3,color=acc,linespacing=1.1)
-retro_left(100,82,y2,'reduction','LiAlH$_4$ (ref. 73)')
-place('fulvene',68,y2); label(68,y2-10,'15','6,6-tetramethylene-\nfulvene')
-retro_left(54,36,y2,'condensation','pyrrolidine,\nMeOH (ref. 72)')
-place('cpd',27,y2); label(27,y2-10,'16','cyclo-\npentadiene')
-plus(18.5,y2)
-place('cpone',10,y2); label(10,y2-10,'17','cyclo-\npentanone')
-ax.text(10,y2+8,'from lignocellulose\n(ref. 74)',ha='center',va='bottom',fontsize=5.8,color=acc,linespacing=1.1)
+place('enone',117,y2); label(117,y2-10,'14','2-cyclopentylcyclo-\npent-2-en-1-one')
+retro_left(102,83,y2,'isomerization','Br or I catalyst,\nheat (ref. 73)')
+place('ylidene',68,y2); label(68,y2-10,'15','2-cyclopentylidene-\ncyclopentanone')
+retro_left(53,35,y2,'aldol\ncondensation','solid base\n(ref. 72)')
+ax.text(18.5,y2,'2 ×',ha='right',va='center',fontsize=8,color=ink)
+place('cpone',25,y2); label(25,y2-10,'16','cyclopentanone')
+ax.text(25,y2+8,'from lignocellulose\n(ref. 72)',ha='center',va='bottom',fontsize=5.8,color=acc,linespacing=1.1)
 out='Scheme1_retrosynthesis_lead2'
 fig.savefig(out+'.png',dpi=600); fig.savefig(out+'.pdf'); fig.savefig(out+'.tif',dpi=600,pil_kwargs={'compression':'tiff_lzw'})
 Image.open(out+'.png').resize((1600,800)).save('preview.png')
