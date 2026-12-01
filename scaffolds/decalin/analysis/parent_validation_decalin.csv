@@ -1,0 +1,3 @@
+parent,dHvap_calc,dHvap_exp,rho_calc,rho_exp,Tb_anchored_C,Tb_exp_C,FP_calc_C,FP_exp_inputs_C,FP_lit_C
+DECC,52.8,50.2,0.882,0.897,192.9,192.9,63.0,60.1,58.0
+DECT,54.7,48.5,0.868,0.87,186.9,186.9,61.5,54.8,58.0
